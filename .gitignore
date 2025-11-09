@@ -1,0 +1,118 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+token.log
+wallet.log
+
+# Build artifacts
+build/
+dist/
+out/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Configuration files (keep examples)
+config.toml
+!config.example.toml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Certificates
+*.pem
+*.key
+*.crt
+*.p12
+
+# Cache
+.cache/
+.cache
+
+# Coverage reports
+coverage/
+*.lcov
+*.profraw
+
+# Profiling
+perf.data
+perf.data.old
+flamegraph.svg
+
+# Solana specific
+.keypair
+.json
+!package.json
+
+# Security - Never commit these
+private_key
+secret_key
+mnemonic
+seed_phrase
+wallet.json
+id.json
+
+# Archives
+*.zip
+*.rar
+*.tar.gz
+*.7z
+
+# Documentation build
+docs/_build/
+docs/build/
+_book/
+
+# Python (for any Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+
+# Rust analyzer
+rust-project.json
+
+# Custom
+*.custom
+*.private
+*.secret
